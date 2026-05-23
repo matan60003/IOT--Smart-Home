@@ -1,4 +1,4 @@
 ## 📎 Project Links
 
-- 📄 [Project Presentation (Canva)](https://www.canva.com/design/DAGlWKVjtMA/Xug8wpEQpuIm3_pYXrBt5w/edit?utm_content=DAGlWKVjtMA&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
-- 🎥 [Demo Video (YouTube)](https://youtu.be/9cs7SWX7vZ0)
+- 📄 [Project Presentation (Slides)](https://docs.google.com/presentation/d/1efLrfK7-hdMzvjkDh-kxW8C6HdzjF3-tVzQwM82_gOQ/edit?usp=sharing)
+- 🎥 [Demo Video (YouTube)](https://youtu.be/WjE7ZPSoyQk)
